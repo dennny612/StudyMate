@@ -46,4 +46,9 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Backend / Node & Environment
 .env
+.env.*
+!.env.example
+node_modules/
